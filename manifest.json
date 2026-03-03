@@ -1,0 +1,13 @@
+{
+  "name": "Helpoo",
+  "short_name": "Helpoo",
+  "description": "Find Work. Hire Right. — India's labour job portal",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#3730A3",
+  "theme_color": "#4F46E5",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}],
+  "categories": ["business","productivity"],
+  "lang": "en-IN"
+}
